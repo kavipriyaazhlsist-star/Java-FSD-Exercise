@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: com.example.approvalflow.ApprovalflowApplicationTests
+-------------------------------------------------------------------------------
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 5.849 s -- in com.example.approvalflow.ApprovalflowApplicationTests
